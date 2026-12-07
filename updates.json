@@ -7,11 +7,11 @@
     "notes": "Кнопка сохранения локального конфига AmneziaWG в «Загрузки»."
   },
   "com.example.twosubtv": {
-    "versionCode": 48,
-    "versionName": "2.37",
-    "apk": "https://github.com/bold992scorpion/luh-tv-updates/releases/download/2sub-tv-v2.37/2SUB-TV-v2.37.apk",
-    "sha256": "83682fce18580341f81563387b72241f4ef750d0269acbf7a5b70c207b684dfc",
-    "notes": "Netflix включает плавный курсор с прокруткой у краёв. Prime Video включает и выключает русские субтитры. Удержание стрелки ускоряет перемотку на основном таймлайне. OK открывает выбранную кнопку «Смотреть» следующей серии."
+    "versionCode": 49,
+    "versionName": "2.38",
+    "apk": "https://github.com/bold992scorpion/luh-tv-updates/releases/download/2sub-tv-v2.38/2SUB-TV-v2.38.apk",
+    "sha256": "39fecb9f8d4cc11057abc8af5950a22fc8004e267cf93727cab35d0127cdfb32",
+    "notes": "Исправлено нажатие «Смотреть фильм» пультом в предупреждении перед просмотром. Стабильная версия без надписи beta7."
   },
   "org.smarttube.stable": {
     "versionCode": 2458,
