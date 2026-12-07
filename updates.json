@@ -7,11 +7,11 @@
     "notes": "Кнопка сохранения локального конфига AmneziaWG в «Загрузки»."
   },
   "com.example.twosubtv": {
-    "versionCode": 49,
-    "versionName": "2.38",
-    "apk": "https://github.com/bold992scorpion/luh-tv-updates/releases/download/2sub-tv-v2.38/2SUB-TV-v2.38.apk",
-    "sha256": "39fecb9f8d4cc11057abc8af5950a22fc8004e267cf93727cab35d0127cdfb32",
-    "notes": "Исправлено нажатие «Смотреть фильм» пультом в предупреждении перед просмотром. Стабильная версия без надписи beta7."
+    "versionCode": 50,
+    "versionName": "2.39",
+    "apk": "https://github.com/bold992scorpion/luh-tv-updates/releases/download/2sub-tv-v2.39/2SUB-TV-v2.39.apk",
+    "sha256": "78fd81fb4b31bbefb558fbb92f8d0b4e4ee0dcb658e3871361852e417500c92f",
+    "notes": "Выбранные кнопки подсвечиваются розовой обводкой и свечением. Кнопки просмотра сохраняют форму и размер."
   },
   "org.smarttube.stable": {
     "versionCode": 2458,
