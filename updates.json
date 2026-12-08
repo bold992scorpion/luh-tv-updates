@@ -7,11 +7,11 @@
     "notes": "Кнопка сохранения локального конфига AmneziaWG в «Загрузки»."
   },
   "com.example.twosubtv": {
-    "versionCode": 51,
-    "versionName": "2.40",
-    "apk": "https://github.com/bold992scorpion/luh-tv-updates/releases/download/2sub-tv-v2.40/2SUB-TV-v2.40.apk",
-    "sha256": "8d00569e8dfb8152e3217e7d55776af5e4d0e010011bc1f0358c6b3bdee668b4",
-    "notes": "Немного смягчено розовое свечение выбранных кнопок."
+    "versionCode": 52,
+    "versionName": "2.41",
+    "apk": "https://github.com/bold992scorpion/luh-tv-updates/releases/download/2sub-tv-v2.41/2SUB-TV-v2.41.apk",
+    "sha256": "731eb9e8c022dbee7c5f84d8771d58bfb2998ca45f72f6a240cc72e46d3b12b4",
+    "notes": "Исправлено управление пультом в окне сведений о серии. Кнопка «Смотреть» выбирается при открытии."
   },
   "org.smarttube.stable": {
     "versionCode": 2458,
