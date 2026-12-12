@@ -26,5 +26,12 @@
     "apk": "https://github.com/bold992scorpion/luh-tv-updates/releases/download/varmatch-mouse-beta-2026.11.15/VARMATCH-TV-mouse-beta.apk",
     "sha256": "9af976873da39f53dfc24e4ce7d3647f83efb959cf591351aa2c24c018f4fc1a",
     "notes": "Стрелки двигают курсор, OK нажимает под ним. У края списка матчей удержание стрелки имитирует свайп."
+  },
+  "local.sedoy.luhclean": {
+    "versionCode": 64,
+    "versionName": "1.63",
+    "apk": "https://github.com/bold992scorpion/luh-tv-updates/releases/download/luh-clean-v1.63/LUH-Clean-v1.63.apk",
+    "sha256": "9d1e1779617c4e54ef5ab903eb8c1cc00eae5ac8a8fe40aec4144813c138efa1",
+    "notes": "Фоновая загрузка, три режима производительности, выбор домашнего экрана и настройка туннеля VPN."
   }
 }
