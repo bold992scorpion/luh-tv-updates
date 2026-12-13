@@ -28,17 +28,17 @@
     "notes": "Стрелки двигают курсор, OK нажимает под ним. У края списка матчей удержание стрелки имитирует свайп."
   },
   "local.sedoy.luhclean": {
-    "versionCode": 65,
-    "versionName": "1.64",
-    "apk": "https://github.com/bold992scorpion/luh-tv-updates/releases/download/luh-clean-v1.64/LUH-Clean-v1.64.apk",
-    "sha256": "35412dfd63bb87c7a90a071f7740d7e83b16477b19b4e2cbe2a721816c175d20",
-    "notes": "Кнопка VPN включает и отключает INCY. Удерживайте кнопку для выбора между INCY и AmneziaWG."
+    "versionCode": 66,
+    "versionName": "1.65",
+    "apk": "https://github.com/bold992scorpion/luh-tv-updates/releases/download/luh-clean-v1.65/LUH-Clean-v1.65.apk",
+    "sha256": "12229cd417eb06303fb1cd033fd22c795df753780b8413081ba2e46eb180913c",
+    "notes": "В разделе обновлений теперь используется 2SUB Pro. Ярлык сайта 2SUB по умолчанию скрыт."
   },
   "local.sedoy.twosubpro": {
-    "versionCode": 107,
-    "versionName": "3.0-beta8",
-    "apk": "https://github.com/bold992scorpion/luh-tv-updates/releases/download/2sub-pro-v3.0-beta8/2SUB-Pro-v3.0-beta8.apk",
-    "sha256": "0743adb05eae37894208ed9caaaea871e99b1c2b12c93ff5d9aa6b0d58ff1e5e",
-    "notes": "Отдельная бета-версия для Android TV. Сезоны с кадрами и прогрессом просмотра, перемотка с пульта, компактные настройки плеера без двойной рамки. Устанавливается отдельно от 2SUB TV 2.41."
+    "versionCode": 108,
+    "versionName": "3.0",
+    "apk": "https://github.com/bold992scorpion/luh-tv-updates/releases/download/2sub-pro-v3.0/2SUB-Pro-v3.0.apk",
+    "sha256": "eeeeec56b0f92fc3e65ee20849b660225e74c300a443f2b7dfedb55a32548771",
+    "notes": "Стабильная версия 2SUB Pro. Устанавливается поверх бета-версии Pro. Обычная 2SUB TV остаётся отдельным приложением."
   }
 }
