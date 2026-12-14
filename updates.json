@@ -21,11 +21,11 @@
     "notes": "SmartTube Stable 32.97. Универсальный APK из официального релиза."
   },
   "local.sedoy.varmatchtv": {
-    "versionCode": 30,
-    "versionName": "1.3.7",
-    "apk": "https://github.com/bold992scorpion/luh-tv-updates/releases/download/varmatch-tv-v1.3.7/VARMATCH-TV-v1.3.7.apk",
-    "sha256": "da852cf8474ca6c3b01b84e1fd1219d92f03154c0456341eb5bce5b2b231cd2d",
-    "notes": "Телефонный интерфейс с мышью для пульта, новая плитка и фильтр рекламных баннеров."
+    "versionCode": 33,
+    "versionName": "1.4.0",
+    "apk": "https://github.com/bold992scorpion/luh-tv-updates/releases/download/varmatch-tv-v1.4.0/VARMATCH-TV-v1.4.0.apk",
+    "sha256": "07688937a2b195e1511e309c23ed90b0a748d2eb50f9f9ad0338e79742075a96",
+    "notes": "Стартовый баннер скрывается автоматически. Матчи открываются без ручного закрытия рекламы."
   },
   "local.sedoy.luhclean": {
     "versionCode": 73,
