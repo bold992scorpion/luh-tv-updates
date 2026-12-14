@@ -14,25 +14,25 @@
     "notes": "Обновление поверх 2.41. Новый каталог, сезоны с кадрами и прогрессом, компактные настройки плеера и перемотка с пульта."
   },
   "org.smarttube.stable": {
-    "versionCode": 2458,
-    "versionName": "32.68",
-    "apk": "https://github.com/bold992scorpion/luh-tv-updates/releases/download/v2026.11.15/SmartTube-stable-32.68-universal.apk",
-    "sha256": "45a36e62110bcb866527ba8e9ab876f4122e1143647bbd0a97362d13803f6b94",
-    "notes": "Официальный SmartTube Stable, универсальный APK"
+    "versionCode": 2487,
+    "versionName": "32.97",
+    "apk": "https://github.com/yuliskov/SmartTube/releases/download/32.97s/SmartTube_stable_32.97_universal.apk",
+    "sha256": "0942e84feef8beb3e1c31e6e03bfe403eaaa1b8b0e6dd203bedb42a9808d397a",
+    "notes": "SmartTube Stable 32.97. Универсальный APK из официального релиза."
   },
   "local.sedoy.varmatchtv": {
-    "versionCode": 26,
-    "versionName": "1.3.3",
-    "apk": "https://github.com/bold992scorpion/luh-tv-updates/releases/download/varmatch-tv-v1.3.3/VARMATCH-TV-v1.3.3.apk",
-    "sha256": "52ae2d6d807f826f931a54e8fe657f7ffd9f0d1b6e8758dcf34f4a64d2442fa6",
-    "notes": "Телефонный интерфейс с мышкой. Стрелки перемещают курсор, OK нажимает. Меню или удержание OK включает прокрутку."
+    "versionCode": 30,
+    "versionName": "1.3.7",
+    "apk": "https://github.com/bold992scorpion/luh-tv-updates/releases/download/varmatch-tv-v1.3.7/VARMATCH-TV-v1.3.7.apk",
+    "sha256": "da852cf8474ca6c3b01b84e1fd1219d92f03154c0456341eb5bce5b2b231cd2d",
+    "notes": "Телефонный интерфейс с мышью для пульта, новая плитка и фильтр рекламных баннеров."
   },
   "local.sedoy.luhclean": {
-    "versionCode": 66,
-    "versionName": "1.65",
-    "apk": "https://github.com/bold992scorpion/luh-tv-updates/releases/download/luh-clean-v1.65/LUH-Clean-v1.65.apk",
-    "sha256": "12229cd417eb06303fb1cd033fd22c795df753780b8413081ba2e46eb180913c",
-    "notes": "В разделе обновлений теперь используется 2SUB Pro. Ярлык сайта 2SUB по умолчанию скрыт."
+    "versionCode": 70,
+    "versionName": "1.69",
+    "apk": "https://github.com/bold992scorpion/luh-tv-updates/releases/download/luh-clean-v1.69/LUH-Clean-v1.69.apk",
+    "sha256": "94e9aae6aa58f9fe4246144d53b170983be82418ed473539d94ba5448c8c6264",
+    "notes": "Обновлён раздел обновлений. Убрано сохранение конфига AmneziaWG. Кнопка VPN для Quattro, новая плитка SmartTube."
   },
   "local.sedoy.twosubpro": {
     "versionCode": 108,
