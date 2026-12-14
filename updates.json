@@ -21,11 +21,11 @@
     "notes": "Официальный SmartTube Stable, универсальный APK"
   },
   "local.sedoy.varmatchtv": {
-    "versionCode": 25,
-    "versionName": "1.3.2",
-    "apk": "https://github.com/bold992scorpion/luh-tv-updates/releases/download/varmatch-mouse-beta-2026.11.15/VARMATCH-TV-mouse-beta.apk",
-    "sha256": "9af976873da39f53dfc24e4ce7d3647f83efb959cf591351aa2c24c018f4fc1a",
-    "notes": "Стрелки двигают курсор, OK нажимает под ним. У края списка матчей удержание стрелки имитирует свайп."
+    "versionCode": 26,
+    "versionName": "1.3.3",
+    "apk": "https://github.com/bold992scorpion/luh-tv-updates/releases/download/varmatch-tv-v1.3.3/VARMATCH-TV-v1.3.3.apk",
+    "sha256": "52ae2d6d807f826f931a54e8fe657f7ffd9f0d1b6e8758dcf34f4a64d2442fa6",
+    "notes": "Телефонный интерфейс с мышкой. Стрелки перемещают курсор, OK нажимает. Меню или удержание OK включает прокрутку."
   },
   "local.sedoy.luhclean": {
     "versionCode": 66,
