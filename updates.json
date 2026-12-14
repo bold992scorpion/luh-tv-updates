@@ -28,11 +28,11 @@
     "notes": "Телефонный интерфейс с мышью для пульта, новая плитка и фильтр рекламных баннеров."
   },
   "local.sedoy.luhclean": {
-    "versionCode": 71,
-    "versionName": "1.70",
-    "apk": "https://github.com/bold992scorpion/luh-tv-updates/releases/download/luh-clean-v1.70/LUH-Clean-v1.70.apk",
-    "sha256": "bd11772ffb47ded9e96b7917b67537654e3b6fd117c305b3d9531b8700f4c7f6",
-    "notes": "Добавлена карточка Quattro VPN с проверкой релизов на GitHub и установкой по подтверждению."
+    "versionCode": 72,
+    "versionName": "1.71",
+    "apk": "https://github.com/bold992scorpion/luh-tv-updates/releases/download/luh-clean-v1.71/LUH-Clean-v1.71.apk",
+    "sha256": "cbbb612640aa7e205a04ed04892053a72ff042c36691b765e3ff2c293373ba8a",
+    "notes": "Новые иконки SmartTube и 2SUB Pro. Проверка обновлений Quattro VPN напрямую на GitHub."
   },
   "local.sedoy.twosubpro": {
     "versionCode": 108,
