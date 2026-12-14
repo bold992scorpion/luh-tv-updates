@@ -28,11 +28,11 @@
     "notes": "Телефонный интерфейс с мышью для пульта, новая плитка и фильтр рекламных баннеров."
   },
   "local.sedoy.luhclean": {
-    "versionCode": 70,
-    "versionName": "1.69",
-    "apk": "https://github.com/bold992scorpion/luh-tv-updates/releases/download/luh-clean-v1.69/LUH-Clean-v1.69.apk",
-    "sha256": "94e9aae6aa58f9fe4246144d53b170983be82418ed473539d94ba5448c8c6264",
-    "notes": "Обновлён раздел обновлений. Убрано сохранение конфига AmneziaWG. Кнопка VPN для Quattro, новая плитка SmartTube."
+    "versionCode": 71,
+    "versionName": "1.70",
+    "apk": "https://github.com/bold992scorpion/luh-tv-updates/releases/download/luh-clean-v1.70/LUH-Clean-v1.70.apk",
+    "sha256": "bd11772ffb47ded9e96b7917b67537654e3b6fd117c305b3d9531b8700f4c7f6",
+    "notes": "Добавлена карточка Quattro VPN с проверкой релизов на GitHub и установкой по подтверждению."
   },
   "local.sedoy.twosubpro": {
     "versionCode": 108,
@@ -40,5 +40,12 @@
     "apk": "https://github.com/bold992scorpion/luh-tv-updates/releases/download/2sub-pro-v3.0/2SUB-Pro-v3.0.apk",
     "sha256": "eeeeec56b0f92fc3e65ee20849b660225e74c300a443f2b7dfedb55a32548771",
     "notes": "Стабильная версия 2SUB Pro. Устанавливается поверх бета-версии Pro. Обычная 2SUB TV остаётся отдельным приложением."
+  },
+  "ru.quattrocloud.vpnapp": {
+    "versionCode": 11600,
+    "versionName": "0.34.4",
+    "apk": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.34.4/Quattro-0.34.4-universal.apk",
+    "sha256": "02b9fef73e41ae5bab6b0d9ab7ca6d12b1ef390d7ab967906af90c1bb8aeae98",
+    "notes": "Quattro VPN для Android. Снижено потребление памяти при работе в фоне."
   }
 }
