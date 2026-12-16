@@ -1,10 +1,10 @@
 {
   "local.sedoy.glasstv": {
-    "versionCode": 61,
-    "versionName": "1.60",
-    "apk": "https://github.com/bold992scorpion/luh-tv-updates/releases/download/luh-tv-v1.60/LUH-TV-v1.60.apk",
-    "sha256": "5caabba96ee86af54b5b16c4c9fcb33ed228711fcdb6e00973e9a22904b47de6",
-    "notes": "Кнопка сохранения локального конфига AmneziaWG в «Загрузки»."
+    "versionCode": 75,
+    "versionName": "1.74",
+    "apk": "https://github.com/bold992scorpion/luh-tv-updates/releases/download/luh-tv-v1.74/LUH-TV-v1.74.apk",
+    "sha256": "3715798f9345fe7bfce7185636ad045e8f18b328c242010268c3a9eaee72ddd4",
+    "notes": "Новый интерфейс LUH Clean для LUH TV. Установите поверх старой версии. Если появится выбор главного экрана, выберите LUH TV и «Всегда». Управление VPN теперь через Quattro VPN вместо AmneziaWG."
   },
   "com.example.twosubtv": {
     "versionCode": 108,
