@@ -1,10 +1,10 @@
 {
   "local.sedoy.glasstv": {
-    "versionCode": 75,
-    "versionName": "1.74",
-    "apk": "https://github.com/bold992scorpion/luh-tv-updates/releases/download/luh-tv-v1.74/LUH-TV-v1.74.apk",
-    "sha256": "3715798f9345fe7bfce7185636ad045e8f18b328c242010268c3a9eaee72ddd4",
-    "notes": "Новый интерфейс LUH Clean для LUH TV. Установите поверх старой версии. Если появится выбор главного экрана, выберите LUH TV и «Всегда». Управление VPN теперь через Quattro VPN вместо AmneziaWG."
+    "versionCode": 76,
+    "versionName": "1.75",
+    "apk": "https://github.com/bold992scorpion/luh-tv-updates/releases/download/luh-tv-v1.75/LUH-TV-v1.75.apk",
+    "sha256": "7c4a657e69ce03ee0fcf5c77d307586b1388e46ed9e7ebb15ba5184abbf1bc8a",
+    "notes": "После обновления снова проверьте обновления. Выберите LUH Clean справа → Скачать и установить. Откройте LUH Clean → Оформление → Домашний экран Android."
   },
   "com.example.twosubtv": {
     "versionCode": 108,
