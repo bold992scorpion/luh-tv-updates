@@ -28,18 +28,18 @@
     "notes": "Стартовый баннер скрывается автоматически. Матчи открываются без ручного закрытия рекламы."
   },
   "local.sedoy.luhclean": {
-    "versionCode": 76,
-    "versionName": "1.75",
-    "apk": "https://github.com/bold992scorpion/luh-tv-updates/releases/download/luh-clean-v1.75/LUH-Clean-v1.75.apk",
-    "sha256": "d318b107559fe4a3ee99540b5060f9e4409cee874f7bcd8f4ff1f0f6482d2f7d",
-    "notes": "На экране обновлений название LUH Clean и номер версии в левом верхнем углу стали крупнее и контрастнее."
+    "versionCode": 80,
+    "versionName": "1.79",
+    "apk": "https://github.com/bold992scorpion/luh-tv-updates/releases/download/luh-clean-v1.79/LUH-Clean-v1.79.apk",
+    "sha256": "6cc2563fc19d4e0d568f832b466f3c08a2c3b85b6c46ac34eaa81cbeb8588ecf",
+    "notes": "Крупные номера версий в разделе обновлений. Музыкальные обои и управление Spotify на главном экране. Для работы включите доступ к уведомлениям в «Оформление» → «Музыка Spotify»."
   },
   "local.sedoy.twosubpro": {
-    "versionCode": 108,
-    "versionName": "3.0",
-    "apk": "https://github.com/bold992scorpion/luh-tv-updates/releases/download/2sub-pro-v3.0/2SUB-Pro-v3.0.apk",
-    "sha256": "eeeeec56b0f92fc3e65ee20849b660225e74c300a443f2b7dfedb55a32548771",
-    "notes": "Стабильная версия 2SUB Pro. Устанавливается поверх бета-версии Pro. Обычная 2SUB TV остаётся отдельным приложением."
+    "versionCode": 123,
+    "versionName": "3.15",
+    "apk": "https://github.com/bold992scorpion/luh-tv-updates/releases/download/2sub-pro-v3.15/2SUB-Pro-v3.15.apk",
+    "sha256": "804b414f759754234d7c00b9fc803982c77acad4aff9c5f397b927582c214ab0",
+    "notes": "Свежие фильмы и сериалы, крупные постеры и фильтры. Новый экран сезонов с прогрессом просмотра. Предзагрузка описаний и серий. При запуске первым загружается ряд «Продолжить просмотр»."
   },
   "ru.quattrocloud.vpnapp": {
     "versionCode": 11600,
