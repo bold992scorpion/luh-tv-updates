@@ -28,11 +28,11 @@
     "notes": "Стартовый баннер скрывается автоматически. Матчи открываются без ручного закрытия рекламы."
   },
   "local.sedoy.luhclean": {
-    "versionCode": 80,
-    "versionName": "1.79",
-    "apk": "https://github.com/bold992scorpion/luh-tv-updates/releases/download/luh-clean-v1.79/LUH-Clean-v1.79.apk",
-    "sha256": "6cc2563fc19d4e0d568f832b466f3c08a2c3b85b6c46ac34eaa81cbeb8588ecf",
-    "notes": "Крупные номера версий в разделе обновлений. Музыкальные обои и управление Spotify на главном экране. Для работы включите доступ к уведомлениям в «Оформление» → «Музыка Spotify»."
+    "versionCode": 81,
+    "versionName": "1.80",
+    "apk": "https://github.com/bold992scorpion/luh-tv-updates/releases/download/luh-clean-v1.80/LUH-Clean-v1.80.apk",
+    "sha256": "2cbb150d59db2659eb9f763c4dfc0c852c039620ce0d5be5eb5f086ee3acacfa",
+    "notes": "Компактный список приложений и автоматическая проверка при входе в раздел. Добавлен LUH Scale для настройки размера текста."
   },
   "local.sedoy.twosubpro": {
     "versionCode": 123,
