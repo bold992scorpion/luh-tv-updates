@@ -28,18 +28,18 @@
     "notes": "Стартовый баннер скрывается автоматически. Матчи открываются без ручного закрытия рекламы."
   },
   "local.sedoy.luhclean": {
-    "versionCode": 81,
-    "versionName": "1.80",
-    "apk": "https://github.com/bold992scorpion/luh-tv-updates/releases/download/luh-clean-v1.80/LUH-Clean-v1.80.apk",
-    "sha256": "2cbb150d59db2659eb9f763c4dfc0c852c039620ce0d5be5eb5f086ee3acacfa",
-    "notes": "Компактный список приложений и автоматическая проверка при входе в раздел. Добавлен LUH Scale для настройки размера текста."
+    "versionCode": 82,
+    "versionName": "1.81",
+    "apk": "https://github.com/bold992scorpion/luh-tv-updates/releases/download/luh-clean-v1.81/LUH-Clean-v1.81.apk",
+    "sha256": "98d90580996ee831a2abb357c00361da8c40a96a9096caa4cbd53582c9c1a062",
+    "notes": "В списке видны установленные версии и отметки «Обновить». Сверху показано число доступных обновлений. Более старая версия выделена красным, новая в каталоге — зелёным."
   },
   "local.sedoy.twosubpro": {
-    "versionCode": 123,
-    "versionName": "3.15",
-    "apk": "https://github.com/bold992scorpion/luh-tv-updates/releases/download/2sub-pro-v3.15/2SUB-Pro-v3.15.apk",
-    "sha256": "804b414f759754234d7c00b9fc803982c77acad4aff9c5f397b927582c214ab0",
-    "notes": "Свежие фильмы и сериалы, крупные постеры и фильтры. Новый экран сезонов с прогрессом просмотра. Предзагрузка описаний и серий. При запуске первым загружается ряд «Продолжить просмотр»."
+    "versionCode": 129,
+    "versionName": "3.21",
+    "apk": "https://github.com/bold992scorpion/luh-tv-updates/releases/download/2sub-pro-v3.21/2SUB-Pro-v3.21.apk",
+    "sha256": "d0a02f9d7e779f6b8932ccba2c33506d9e891ed7635e1db17d9cce14d8d10dbb",
+    "notes": "Крупные названия в две строки, более плотная сетка постеров, рейтинги и отметки просмотра из аккаунта. Скрыты рекомендации поверх фильма перед титрами."
   },
   "ru.quattrocloud.vpnapp": {
     "versionCode": 11600,
