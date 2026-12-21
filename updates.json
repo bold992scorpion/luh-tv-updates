@@ -47,5 +47,12 @@
     "apk": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.34.4/Quattro-0.34.4-universal.apk",
     "sha256": "02b9fef73e41ae5bab6b0d9ab7ca6d12b1ef390d7ab967906af90c1bb8aeae98",
     "notes": "Quattro VPN для Android. Снижено потребление памяти при работе в фоне."
+  },
+  "local.sedoy.luhscale": {
+    "versionCode": 2,
+    "versionName": "1.1",
+    "apk": "https://github.com/bold992scorpion/luh-tv-updates/releases/download/luh-scale-v1.1/LUH-Scale-v1.1.apk",
+    "sha256": "a28d35189b21b98054bd9acb2befeb579abed024f21dc970a5b9a8c22250eb16",
+    "notes": "Размер шрифта для каждого приложения. Картинки остаются прежнего размера. При первой установке нужны разрешения через ADB. Инструкция в описании релиза на GitHub."
   }
 }
