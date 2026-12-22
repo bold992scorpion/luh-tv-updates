@@ -49,10 +49,10 @@
     "notes": "Quattro VPN для Android. Снижено потребление памяти при работе в фоне."
   },
   "local.sedoy.luhscale": {
-    "versionCode": 2,
-    "versionName": "1.1",
-    "apk": "https://github.com/bold992scorpion/luh-tv-updates/releases/download/luh-scale-v1.1/LUH-Scale-v1.1.apk",
-    "sha256": "a28d35189b21b98054bd9acb2befeb579abed024f21dc970a5b9a8c22250eb16",
-    "notes": "Размер шрифта для каждого приложения. Картинки остаются прежнего размера. При первой установке нужны разрешения через ADB. Инструкция в описании релиза на GitHub."
+    "versionCode": 3,
+    "versionName": "1.2",
+    "apk": "https://github.com/bold992scorpion/luh-tv-updates/releases/download/luh-scale-v1.2/LUH-Scale-v1.2.apk",
+    "sha256": "7599eb966d548d96b0faa897c168f456d5c4f9040b5fe09f6af9acf663efca8c",
+    "notes": "Новая иконка и широкая плитка для Android TV. При обновлении профили сохраняются. Для первой установки нужны два разрешения через ADB, инструкция на GitHub."
   }
 }
