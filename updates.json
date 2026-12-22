@@ -28,11 +28,11 @@
     "notes": "Стартовый баннер скрывается автоматически. Матчи открываются без ручного закрытия рекламы."
   },
   "local.sedoy.luhclean": {
-    "versionCode": 82,
-    "versionName": "1.81",
-    "apk": "https://github.com/bold992scorpion/luh-tv-updates/releases/download/luh-clean-v1.81/LUH-Clean-v1.81.apk",
-    "sha256": "98d90580996ee831a2abb357c00361da8c40a96a9096caa4cbd53582c9c1a062",
-    "notes": "В списке видны установленные версии и отметки «Обновить». Сверху показано число доступных обновлений. Более старая версия выделена красным, новая в каталоге — зелёным."
+    "versionCode": 84,
+    "versionName": "1.83",
+    "apk": "https://github.com/bold992scorpion/luh-tv-updates/releases/download/luh-clean-v1.83/LUH-Clean-v1.83.apk",
+    "sha256": "7c507bb34b7f833da0402a03e3a6c7a63160c02c5be09aa6d6e22608d975f26c",
+    "notes": "При обновлении видны загрузка, проверка файла и установка. Версии обновляются автоматически. После перезапуска LUH Clean покажет результат."
   },
   "local.sedoy.twosubpro": {
     "versionCode": 129,
